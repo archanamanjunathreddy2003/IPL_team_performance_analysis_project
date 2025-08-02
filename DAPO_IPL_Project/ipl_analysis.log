@@ -1,0 +1,79 @@
+2025-07-29 19:41:13,387:ERROR:Database connection failed: 1045 (28000): Access denied for user 'root'@'localhost' (using password: YES)
+2025-07-29 19:44:13,715:INFO:Connected to MySQL successfully.
+2025-07-29 19:44:13,790:ERROR:Table creation failed: 1064 (42000): You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'over INT, ball INT, batsman VARCHAR(100),
+            non_striker VARCHAR(100), ' at line 4
+2025-07-29 19:46:43,249:INFO:Connected to MySQL successfully.
+2025-07-29 19:46:43,291:ERROR:Table creation failed: 1064 (42000): You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'over INT,
+            ball INT,
+            batsman VARCHAR(100),
+            no' at line 6
+2025-07-29 19:47:50,514:INFO:Connected to MySQL successfully.
+2025-07-29 19:47:50,606:INFO:Tables created successfully.
+2025-07-29 19:47:50,967:INFO:CSV data loaded and cleaned successfully.
+2025-07-29 19:47:50,969:ERROR:Data insertion failed: Not all parameters were used in the SQL statement
+2025-07-29 19:52:04,017:INFO:Connected to MySQL successfully.
+2025-07-29 19:52:04,096:INFO:Tables created successfully.
+2025-07-29 19:52:04,416:INFO:CSV data loaded and cleaned successfully.
+2025-07-29 19:52:04,417:ERROR:Data insertion failed: Not all parameters were used in the SQL statement
+2025-07-29 19:53:35,658:INFO:Connected to MySQL successfully.
+2025-07-29 19:53:35,679:INFO:Tables created successfully.
+2025-07-29 19:53:36,001:INFO:CSV data loaded and cleaned successfully.
+2025-07-29 19:53:36,012:ERROR:Data insertion failed: 1054 (42S22): Unknown column 'nan' in 'field list'
+2025-07-29 19:56:35,818:INFO:Connected to MySQL successfully.
+2025-07-29 19:56:35,833:INFO:Tables created successfully.
+2025-07-29 19:56:36,149:INFO:CSV data loaded and cleaned successfully.
+2025-07-29 19:57:40,843:INFO:Data inserted into MySQL successfully.
+2025-07-29 19:59:31,273:ERROR:Unhandled error: 'value' must be an instance of str or bytes, not a None
+2025-07-29 20:03:57,854:INFO:Connected to MySQL successfully.
+2025-07-29 20:03:57,872:INFO:Tables created successfully.
+2025-07-29 20:03:58,188:INFO:CSV data loaded and cleaned successfully.
+2025-07-29 20:04:59,005:INFO:Data inserted into MySQL successfully.
+2025-07-29 20:05:28,310:ERROR:Unhandled error: 'value' must be an instance of str or bytes, not a None
+2025-07-29 20:17:06,172:INFO:Connected to MySQL successfully.
+2025-07-29 20:17:06,189:INFO:Tables created successfully.
+2025-07-29 20:17:06,514:INFO:CSV data loaded and cleaned successfully.
+2025-07-29 20:18:08,789:INFO:Data inserted into MySQL successfully.
+2025-07-29 20:21:44,052:INFO:Report saved: team_wins.csv
+2025-07-29 20:21:44,057:INFO:Report saved: season_wins.csv
+2025-07-29 21:26:21,583:INFO:Connected to MySQL successfully.
+2025-07-29 21:26:21,599:INFO:Tables created successfully.
+2025-07-29 21:26:21,953:INFO:CSV data loaded and cleaned successfully.
+2025-07-29 21:26:56,070:INFO:Data inserted into MySQL successfully.
+2025-07-30 08:42:07,077:INFO:Connected to MySQL successfully.
+2025-07-30 08:42:07,088:INFO:Tables created successfully.
+2025-07-30 08:42:07,505:INFO:CSV data loaded and cleaned successfully.
+2025-07-30 08:42:36,980:INFO:Data inserted into MySQL successfully.
+2025-07-31 16:46:11,319:INFO:Connected to MySQL successfully.
+2025-07-31 16:46:11,370:INFO:Tables created successfully.
+2025-07-31 16:46:11,721:INFO:CSV data loaded and cleaned successfully.
+2025-07-31 16:46:36,597:INFO:Data inserted into MySQL successfully.
+2025-08-01 08:52:48,029:INFO:Connected to MySQL successfully.
+2025-08-01 08:52:48,058:INFO:Tables created successfully.
+2025-08-01 08:52:48,392:INFO:CSV data loaded and cleaned successfully.
+2025-08-01 08:53:33,619:INFO:Data inserted into MySQL successfully.
+2025-08-01 09:02:51,591:INFO:Connected to MySQL successfully.
+2025-08-01 09:02:51,599:INFO:Tables created successfully.
+2025-08-01 09:02:51,925:INFO:CSV data loaded and cleaned successfully.
+2025-08-01 09:04:04,116:INFO:Data inserted into MySQL successfully.
+2025-08-01 13:52:48,217:INFO:Connected to MySQL successfully.
+2025-08-01 13:52:48,277:INFO:Tables created successfully.
+2025-08-01 13:52:48,671:INFO:CSV data loaded and cleaned successfully.
+2025-08-01 13:54:07,196:INFO:Data inserted into MySQL successfully.
+2025-08-01 16:08:07,976:INFO:Connected to MySQL successfully.
+2025-08-01 16:08:08,008:INFO:Tables created successfully.
+2025-08-01 16:08:08,330:INFO:CSV data loaded and cleaned successfully.
+2025-08-01 16:08:33,575:INFO:Data inserted into MySQL successfully.
+2025-08-01 16:56:16,690:INFO:Connected to MySQL successfully.
+2025-08-01 16:56:16,704:INFO:Tables created successfully.
+2025-08-01 16:56:17,079:INFO:CSV data loaded and cleaned successfully.
+2025-08-01 16:57:36,171:INFO:Data inserted into MySQL successfully.
+2025-08-02 09:42:02,888:INFO:Connected to MySQL successfully.
+2025-08-02 09:42:02,922:INFO:Tables created successfully.
+2025-08-02 09:42:03,502:INFO:CSV data loaded and cleaned successfully.
+2025-08-02 09:43:21,019:INFO:Data inserted into MySQL successfully.
+2025-08-02 09:45:42,502:INFO:Report saved: team_wins.csv
+2025-08-02 09:45:42,507:INFO:Report saved: season_wins.csv
+2025-08-02 12:50:06,230:INFO:Connected to MySQL successfully.
+2025-08-02 12:50:06,290:INFO:Tables created successfully.
+2025-08-02 12:50:06,735:INFO:CSV data loaded and cleaned successfully.
+2025-08-02 12:51:27,074:INFO:Data inserted into MySQL successfully.
